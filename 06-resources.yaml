@@ -8,7 +8,7 @@ metadata:
     tier: frontend
     team: roboshop-frontend
   annotations:
-    jenkins_url: "https://jenkins.joindevops.com/job/roboshop/frontend"
+    jenkins_url: "https://jenkins.gcart.com/roboshop/frontend"
 spec:
   containers:
   - name: nginx
